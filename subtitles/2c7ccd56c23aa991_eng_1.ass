@@ -1,0 +1,523 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:06.26,0:00:08.34,Default,,0,0,0,,[PA chiming]
+Dialogue: 1,0:00:08.34,0:00:11.01,Default,,0,0,0,,[ANNOUNCER 10A] Announcing the\Narrival of Japan Air Splendor,
+Dialogue: 1,0:00:11.01,0:00:15.14,Default,,0,0,0,,flight 1-1-2-3,\Narriving from Seattle.
+Dialogue: 1,0:00:15.14,0:00:16.35,Default,,0,0,0,,I repeat, announcing\Nthe arrival...
+Dialogue: 1,0:00:16.35,0:00:17.52,Default,,0,0,0,,[KENJI laughs]
+Dialogue: 1,0:00:17.52,0:00:18.64,Default,,0,0,0,,[AYA screams]
+Dialogue: 1,0:00:18.64,0:00:20.40,Default,,0,0,0,,[CROWD gasping]
+Dialogue: 1,0:00:20.40,0:00:22.81,Default,,0,0,0,,[KENJI]\NCalm down! It's just me, Aya.
+Dialogue: 1,0:00:22.81,0:00:25.15,Default,,0,0,0,,[HANA]\NHey, Dad! Welcome home!
+Dialogue: 1,0:00:25.15,0:00:26.86,Default,,0,0,0,,Thanks, hon. Good to see ya!
+Dialogue: 1,0:00:26.86,0:00:30.07,Default,,0,0,0,,[gasps] Daddy!
+Dialogue: 1,0:00:30.07,0:00:31.32,Default,,0,0,0,,[KENJI, AYA laughing]
+Dialogue: 1,0:00:31.32,0:00:33.37,Default,,0,0,0,,[MIKI]\NFor the first time in two years,
+Dialogue: 1,0:00:33.37,0:00:36.12,Default,,0,0,0,,Aya's father traveled\Nback to Japan!
+Dialogue: 1,0:00:36.12,0:00:39.29,Default,,0,0,0,,So tell us. How amazing\Nwas Patagonia?
+Dialogue: 1,0:00:39.29,0:00:40.33,Default,,0,0,0,,Well, for starters,
+Dialogue: 1,0:00:40.33,0:00:43.59,Default,,0,0,0,,there were a ton of animals\Nthat Africa didn't have.
+Dialogue: 1,0:00:43.59,0:00:44.59,Default,,0,0,0,,Here's a sneak-peek!
+Dialogue: 1,0:00:44.59,0:00:46.88,Default,,0,0,0,,[AYA]\NWow! A whole pack of alpacas?
+Dialogue: 1,0:00:46.88,0:00:49.26,Default,,0,0,0,,No, not alpacas.\NThey're guanacos!
+Dialogue: 1,0:00:49.26,0:00:50.13,Default,,0,0,0,,Huh?
+Dialogue: 1,0:00:50.13,0:00:51.59,Default,,0,0,0,,[HANA laughs]
+Dialogue: 1,0:00:51.59,0:00:54.93,Default,,0,0,0,,[MIKI] Aya's father is a\Nfamous wildlife photographer.
+Dialogue: 1,0:00:54.93,0:00:58.10,Default,,0,0,0,,His job takes him\Nall over the world.
+Dialogue: 1,0:00:59.60,0:01:03.19,Default,,0,0,0,,[KENJI] Whoa. Look at the way\Nthis guy carries himself!
+Dialogue: 1,0:01:03.19,0:01:05.52,Default,,0,0,0,,And he knows how to\Nwork the camera, too.
+Dialogue: 1,0:01:05.52,0:01:07.03,Default,,0,0,0,,My kinda kitty! Oh, that's good!
+Dialogue: 1,0:01:07.03,0:01:10.40,Default,,0,0,0,,[laughs] He never\Nwastes an opportunity!
+Dialogue: 1,0:01:10.40,0:01:14.91,Default,,0,0,0,,Ugh! What, do we have to be\Nanimals to get your attention?!
+Dialogue: 1,0:02:48.67,0:02:51.51,Default,,0,0,0,,[MIDORI] Huh? Your dad\Nhasn't made it home yet?
+Dialogue: 1,0:02:51.51,0:02:52.55,Default,,0,0,0,,[AYA]\NMm-hm.
+Dialogue: 1,0:02:52.55,0:02:53.42,Default,,0,0,0,,I'm sorry.
+Dialogue: 1,0:02:53.42,0:02:56.09,Default,,0,0,0,,I was under the impression he\Nwas back in Japan right now.
+Dialogue: 1,0:02:56.09,0:02:57.43,Default,,0,0,0,,He is.
+Dialogue: 1,0:02:57.43,0:03:01.52,Default,,0,0,0,,But as soon as his plane landed,\Nhe left for a meeting in Tokyo.
+Dialogue: 1,0:03:01.52,0:03:03.98,Default,,0,0,0,,He hasn't gotten around to the\N"home" part of coming home.
+Dialogue: 1,0:03:03.98,0:03:06.77,Default,,0,0,0,,Okay. But lots of\Nfathers are like that.
+Dialogue: 1,0:03:06.77,0:03:09.11,Default,,0,0,0,,And think of all the\Ncatching-up he has to do.
+Dialogue: 1,0:03:09.11,0:03:13.03,Default,,0,0,0,,Aber. I bet you missed him in\Nthe two years he was gone.
+Dialogue: 1,0:03:13.03,0:03:14.69,Default,,0,0,0,,[AYA]\NI sure did.
+Dialogue: 1,0:03:14.69,0:03:18.20,Default,,0,0,0,,Plus, I was thinking it'd be\Ncool for him to meet you guys.
+Dialogue: 1,0:03:18.20,0:03:20.66,Default,,0,0,0,,Ah! If you want to introduce us,
+Dialogue: 1,0:03:20.66,0:03:23.83,Default,,0,0,0,,then why don't you invite your\Npapa to the Christmas party?
+Dialogue: 1,0:03:23.83,0:03:25.62,Default,,0,0,0,,Oh! What a great idea!
+Dialogue: 1,0:03:25.62,0:03:26.62,Default,,0,0,0,,[AYA]\NParty?
+Dialogue: 1,0:03:26.62,0:03:27.79,Default,,0,0,0,,Remember?
+Dialogue: 1,0:03:27.79,0:03:30.00,Default,,0,0,0,,Emmy's throwing a Christmas\Nparty at her house.
+Dialogue: 1,0:03:30.00,0:03:31.55,Default,,0,0,0,,To get us in the holiday spirit.
+Dialogue: 1,0:03:31.55,0:03:32.88,Default,,0,0,0,,And the party's on a weekend,
+Dialogue: 1,0:03:32.88,0:03:34.97,Default,,0,0,0,,so your dad should\Nbe able to make it.
+Dialogue: 1,0:03:34.97,0:03:36.01,Default,,0,0,0,,That's true!
+Dialogue: 1,0:03:36.01,0:03:38.84,Default,,0,0,0,,Most publishers close up shop\Non the weekends, don't they?
+Dialogue: 1,0:03:38.84,0:03:41.47,Default,,0,0,0,,This plan is bound\Nto work! All right!
+Dialogue: 1,0:03:43.06,0:03:44.10,Default,,0,0,0,,[EDITOR]\NThank you kindly.
+Dialogue: 1,0:03:44.10,0:03:46.77,Default,,0,0,0,,That should be everything we\Nneed regarding the contract.
+Dialogue: 1,0:03:46.77,0:03:49.40,Default,,0,0,0,,And hopefully, this\Ncontract won't be the last.
+Dialogue: 1,0:03:49.40,0:03:51.61,Default,,0,0,0,,[KENJI] Hopefully.\NBut I have to get going.
+Dialogue: 1,0:03:51.61,0:03:54.19,Default,,0,0,0,,My daughters are waiting,\Nso excuse me.
+Dialogue: 1,0:03:54.19,0:03:55.99,Default,,0,0,0,,Actually, before you go,
+Dialogue: 1,0:03:55.99,0:03:58.57,Default,,0,0,0,,we could use your help\Nwith something else.
+Dialogue: 1,0:03:58.57,0:04:00.45,Default,,0,0,0,,I'm listening.
+Dialogue: 1,0:04:00.91,0:04:03.49,Default,,0,0,0,,[bell chimes]
+Dialogue: 1,0:04:03.49,0:04:05.00,Default,,0,0,0,,Wanna hit up the arcade?
+Dialogue: 1,0:04:05.00,0:04:06.25,Default,,0,0,0,,I don't know.
+Dialogue: 1,0:04:06.25,0:04:07.08,Default,,0,0,0,,[phone chimes]
+Dialogue: 1,0:04:07.08,0:04:11.67,Default,,0,0,0,,[SHOUTA] Mm?\NIt's a text from Takayashiki.
+Dialogue: 1,0:04:11.67,0:04:13.04,Default,,0,0,0,,Wonder what's up.
+Dialogue: 1,0:04:13.04,0:04:14.67,Default,,0,0,0,,"Do you have any plans\Nfor tomorrow night?
+Dialogue: 1,0:04:14.67,0:04:17.51,Default,,0,0,0,,It would be really cool if\Nwe could hang out and...
+Dialogue: 1,0:04:17.51,0:04:21.01,Default,,0,0,0,,I could finally introduce\Nyou to my dad?"
+Dialogue: 1,0:04:21.01,0:04:22.80,Default,,0,0,0,,Hey. Is this real life?
+Dialogue: 1,0:04:22.80,0:04:25.43,Default,,0,0,0,,Fortunately, yes. Congrats.
+Dialogue: 1,0:04:25.43,0:04:28.23,Default,,0,0,0,,[SHOUTA] I can't meet her\Ndad before we even date!
+Dialogue: 1,0:04:28.23,0:04:32.61,Default,,0,0,0,,Ryuji! I'm terrified.\NPlease come with me!
+Dialogue: 1,0:04:33.82,0:04:34.98,Default,,0,0,0,,[KENJI]\NI'm home!
+Dialogue: 1,0:04:34.98,0:04:38.15,Default,,0,0,0,,[AYA] It's about time!\NYou must be pretty hungry, huh?
+Dialogue: 1,0:04:38.15,0:04:40.45,Default,,0,0,0,,Lucky for you, I've been\Ncooking up a storm!
+Dialogue: 1,0:04:40.45,0:04:43.41,Default,,0,0,0,,Thank you, but I'm\Nactually not hungry.
+Dialogue: 1,0:04:43.41,0:04:44.87,Default,,0,0,0,,I ate something on the train.
+Dialogue: 1,0:04:44.87,0:04:46.12,Default,,0,0,0,,You what?
+Dialogue: 1,0:04:46.12,0:04:47.08,Default,,0,0,0,,Too bad.
+Dialogue: 1,0:04:47.08,0:04:49.66,Default,,0,0,0,,Maybe give us a heads-up\Nthe next time you do that?
+Dialogue: 1,0:04:49.66,0:04:53.50,Default,,0,0,0,,Guess I'm not used to\Nhome-cooked meals these days.
+Dialogue: 1,0:04:53.50,0:04:56.76,Default,,0,0,0,,You're in a good mood.\NWhat's got you feeling so happy?
+Dialogue: 1,0:04:56.76,0:04:59.26,Default,,0,0,0,,Well, I just landed\Nan awesome new gig.
+Dialogue: 1,0:04:59.26,0:05:00.63,Default,,0,0,0,,I guess it shows.
+Dialogue: 1,0:05:00.63,0:05:02.89,Default,,0,0,0,,Is this new gig\Nfor photography?
+Dialogue: 1,0:05:02.89,0:05:03.89,Default,,0,0,0,,You know it!
+Dialogue: 1,0:05:03.89,0:05:07.35,Default,,0,0,0,,And this time your pops will\Nbe shooting bears in the wild!
+Dialogue: 1,0:05:07.35,0:05:09.06,Default,,0,0,0,,Ha! We're following\Na local hunter
+Dialogue: 1,0:05:09.06,0:05:11.44,Default,,0,0,0,,so we can get some great shots!
+Dialogue: 1,0:05:11.44,0:05:14.94,Default,,0,0,0,,Awesome, right? Tomorrow.\NI'm leaving for the mountains.
+Dialogue: 1,0:05:14.94,0:05:16.78,Default,,0,0,0,,What? Tomorrow?
+Dialogue: 1,0:05:16.78,0:05:18.99,Default,,0,0,0,,But Daddy, tomorrow is Saturday!
+Dialogue: 1,0:05:18.99,0:05:21.49,Default,,0,0,0,,What about the Christmas party\Nyou promised you'd go to?
+Dialogue: 1,0:05:21.49,0:05:24.87,Default,,0,0,0,,Oh, yeah, that.\NMust have slipped my mind.
+Dialogue: 1,0:05:24.87,0:05:27.83,Default,,0,0,0,,But I'd be crazy to pass up\Nan opportunity like this!
+Dialogue: 1,0:05:27.83,0:05:32.00,Default,,0,0,0,,[AYA]\NI see. So you forgot about me.
+Dialogue: 1,0:05:32.00,0:05:33.83,Default,,0,0,0,,Don't think that way.
+Dialogue: 1,0:05:33.83,0:05:36.67,Default,,0,0,0,,I'm really sorry, sweetie.\NAs soon as we're finished--
+Dialogue: 1,0:05:36.67,0:05:37.59,Default,,0,0,0,,[AYA]\NI don't care.
+Dialogue: 1,0:05:37.59,0:05:38.76,Default,,0,0,0,,Huh?
+Dialogue: 1,0:05:38.76,0:05:41.59,Default,,0,0,0,,Do what you want!\NI don't care anymore!
+Dialogue: 1,0:05:41.59,0:05:42.63,Default,,0,0,0,,[KENJI]\NWhat? Hey!
+Dialogue: 1,0:05:42.63,0:05:43.84,Default,,0,0,0,,Come back, Aya!
+Dialogue: 1,0:05:43.84,0:05:45.14,Default,,0,0,0,,Aya!
+Dialogue: 1,0:05:47.10,0:05:49.22,Default,,0,0,0,,[HANA] She had every right\Nto react like that.
+Dialogue: 1,0:05:49.22,0:05:50.10,Default,,0,0,0,,Why?
+Dialogue: 1,0:05:50.10,0:05:51.23,Default,,0,0,0,,You should know.
+Dialogue: 1,0:05:51.23,0:05:53.31,Default,,0,0,0,,This wasn't just some\Nrandom Christmas party
+Dialogue: 1,0:05:53.31,0:05:54.52,Default,,0,0,0,,for you to blow off.
+Dialogue: 1,0:05:54.52,0:05:56.73,Default,,0,0,0,,She wanted you to meet\Nall of her friends.
+Dialogue: 1,0:05:56.73,0:05:58.23,Default,,0,0,0,,Ah, so that's why.
+Dialogue: 1,0:05:58.23,0:05:59.48,Default,,0,0,0,,Dad, she loves you
+Dialogue: 1,0:05:59.48,0:06:01.07,Default,,0,0,0,,and wants you to be\Na part of her life.
+Dialogue: 1,0:06:01.07,0:06:04.03,Default,,0,0,0,,So stop disappointing\Nher like this.
+Dialogue: 1,0:06:15.29,0:06:16.79,Default,,0,0,0,,[MIKI]\NHey there, Aya!
+Dialogue: 1,0:06:16.79,0:06:21.13,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:06:21.13,0:06:24.84,Default,,0,0,0,,[cries] I'm so glad you're here!
+Dialogue: 1,0:06:24.84,0:06:27.51,Default,,0,0,0,,Um. What's going on?
+Dialogue: 1,0:06:33.02,0:06:36.06,Default,,0,0,0,,Now rain?
+Dialogue: 1,0:06:36.06,0:06:37.44,Default,,0,0,0,,[MIDORI] The first place\Nyou thought to bring her
+Dialogue: 1,0:06:37.44,0:06:38.94,Default,,0,0,0,,was the Saikoro Club?
+Dialogue: 1,0:06:38.94,0:06:39.94,Default,,0,0,0,,I'm sorry.
+Dialogue: 1,0:06:39.94,0:06:41.44,Default,,0,0,0,,It's fine, I guess.
+Dialogue: 1,0:06:41.44,0:06:46.16,Default,,0,0,0,,[KENJI] Excuse me. Have any\Nof you seen my little girl?
+Dialogue: 1,0:06:46.16,0:06:48.28,Default,,0,0,0,,[AYA]\NHuh? Daddy?
+Dialogue: 1,0:06:48.28,0:06:49.16,Default,,0,0,0,,[KENJI]\NThere you are.
+Dialogue: 1,0:06:49.16,0:06:50.70,Default,,0,0,0,,[AYA]\NWhat are you doing here?
+Dialogue: 1,0:06:50.70,0:06:51.62,Default,,0,0,0,,Don't be mad.
+Dialogue: 1,0:06:51.62,0:06:54.08,Default,,0,0,0,,I messaged Hana and\Ntold her where you were.
+Dialogue: 1,0:06:54.08,0:06:56.71,Default,,0,0,0,,We should get going.\NYour sister's waiting for us.
+Dialogue: 1,0:06:56.71,0:06:59.04,Default,,0,0,0,,No! Get away from me!
+Dialogue: 1,0:06:59.04,0:07:00.75,Default,,0,0,0,,But, I...
+Dialogue: 1,0:07:00.75,0:07:01.88,Default,,0,0,0,,That's harsh.
+Dialogue: 1,0:07:01.88,0:07:02.96,Default,,0,0,0,,[TAKERU]\NOkay then.
+Dialogue: 1,0:07:02.96,0:07:03.88,Default,,0,0,0,,[BOTH]\NHuh?
+Dialogue: 1,0:07:03.88,0:07:05.63,Default,,0,0,0,,If you'd rather not\Nmake your way home yet,
+Dialogue: 1,0:07:05.63,0:07:07.51,Default,,0,0,0,,why not partake in a game?
+Dialogue: 1,0:07:07.51,0:07:09.76,Default,,0,0,0,,For once, I'm not\Nin a gaming mood.
+Dialogue: 1,0:07:09.76,0:07:11.51,Default,,0,0,0,,[TAKERU]\NYou're currently in a game shop.
+Dialogue: 1,0:07:11.51,0:07:13.64,Default,,0,0,0,,If you're gonna stay here,\Nyou're gonna play here,
+Dialogue: 1,0:07:13.64,0:07:16.27,Default,,0,0,0,,otherwise you know\Nwhere to find the exit.
+Dialogue: 1,0:07:16.27,0:07:18.44,Default,,0,0,0,,[MIDORI]\NRead the room a little, boss.
+Dialogue: 1,0:07:18.44,0:07:21.11,Default,,0,0,0,,What could he\Npossibly be thinking?
+Dialogue: 1,0:07:22.11,0:07:24.61,Default,,0,0,0,,Fine, then. I'll play.
+Dialogue: 1,0:07:24.61,0:07:27.41,Default,,0,0,0,,[TAKERU]\NHmph. Sir, would you be so kind
+Dialogue: 1,0:07:27.41,0:07:29.37,Default,,0,0,0,,as to take the seat\Nacross from her?
+Dialogue: 1,0:07:29.37,0:07:30.95,Default,,0,0,0,,Me? I'm playing, too?
+Dialogue: 1,0:07:30.95,0:07:33.24,Default,,0,0,0,,What? That's not\Npart of the deal!
+Dialogue: 1,0:07:33.24,0:07:35.96,Default,,0,0,0,,Ah. But tough luck,\Nwe need four players.
+Dialogue: 1,0:07:35.96,0:07:37.87,Default,,0,0,0,,Midori and Miki should\Nhave a seat, too.
+Dialogue: 1,0:07:37.87,0:07:39.17,Default,,0,0,0,,Why can't you play with us?
+Dialogue: 1,0:07:39.17,0:07:41.09,Default,,0,0,0,,[TAKERU]\NThis is Blokus.
+Dialogue: 1,0:07:41.09,0:07:43.92,Default,,0,0,0,,It's a territorial strategy\Ngame from France.
+Dialogue: 1,0:07:43.92,0:07:47.59,Default,,0,0,0,,There are varied shapes of block\Npieces in four sets of colors.
+Dialogue: 1,0:07:47.59,0:07:49.51,Default,,0,0,0,,Everyone picks a color\Nand takes turns
+Dialogue: 1,0:07:49.51,0:07:51.39,Default,,0,0,0,,putting their blocks\Non the board.
+Dialogue: 1,0:07:51.39,0:07:54.64,Default,,0,0,0,,The one who manages to put\Ndown the most pieces wins.
+Dialogue: 1,0:07:54.64,0:07:56.39,Default,,0,0,0,,You're required to\Nplace your first piece
+Dialogue: 1,0:07:56.39,0:07:58.60,Default,,0,0,0,,on your own corner\Nof the Blokus board.
+Dialogue: 1,0:07:58.60,0:07:59.60,Default,,0,0,0,,Every piece after that
+Dialogue: 1,0:07:59.60,0:08:04.65,Default,,0,0,0,,should touch a corner of\Na previously placed block.
+Dialogue: 1,0:08:04.65,0:08:07.70,Default,,0,0,0,,Your edges are not\Nallowed to touch.
+Dialogue: 1,0:08:07.70,0:08:09.41,Default,,0,0,0,,That's pretty much the game.
+Dialogue: 1,0:08:09.41,0:08:12.03,Default,,0,0,0,,You can begin with whatever\Npiece you want to.
+Dialogue: 1,0:08:12.03,0:08:14.99,Default,,0,0,0,,And feel free to touch\Nthe other players' blocks.
+Dialogue: 1,0:08:14.99,0:08:17.75,Default,,0,0,0,,Let's see what the\Nfour of you can do!
+Dialogue: 1,0:08:17.75,0:08:20.21,Default,,0,0,0,,I'll start us off this time.
+Dialogue: 1,0:08:20.21,0:08:21.63,Default,,0,0,0,,You'll notice the Blokus pieces
+Dialogue: 1,0:08:21.63,0:08:24.46,Default,,0,0,0,,are composed of\None to five blocks.
+Dialogue: 1,0:08:24.46,0:08:26.92,Default,,0,0,0,,For every piece you're\Nunable to play by the end,
+Dialogue: 1,0:08:26.92,0:08:29.18,Default,,0,0,0,,you lose one point per block.
+Dialogue: 1,0:08:29.18,0:08:31.64,Default,,0,0,0,,That's why most people play\Nthe bigger pieces first
+Dialogue: 1,0:08:31.64,0:08:32.76,Default,,0,0,0,,and foremost.
+Dialogue: 1,0:08:32.76,0:08:35.77,Default,,0,0,0,,Also, they want to extend\Nto the center of the board
+Dialogue: 1,0:08:35.77,0:08:38.94,Default,,0,0,0,,and invade the other players'\Nterritories early on.
+Dialogue: 1,0:08:42.61,0:08:46.48,Default,,0,0,0,,I'm gonna steer clear\Nof my dad's territory.
+Dialogue: 1,0:08:46.48,0:08:47.61,Default,,0,0,0,,[MIDORI]\NNot smart.
+Dialogue: 1,0:08:47.61,0:08:49.74,Default,,0,0,0,,If you play pieces in\Nyour own zone like that,
+Dialogue: 1,0:08:49.74,0:08:51.57,Default,,0,0,0,,you'll run out of\Nspace really quickly.
+Dialogue: 1,0:08:51.57,0:08:54.78,Default,,0,0,0,,Like I care.
+Dialogue: 1,0:08:54.78,0:08:57.33,Default,,0,0,0,,[KENJI]\NWow, she must really hate me.
+Dialogue: 1,0:09:05.80,0:09:10.97,Default,,0,0,0,,Uh! What's the big idea?\NI don't want you on my side!
+Dialogue: 1,0:09:10.97,0:09:13.89,Default,,0,0,0,,Let's talk.\NAt least hear me out.
+Dialogue: 1,0:09:13.89,0:09:16.26,Default,,0,0,0,,I have zero things\Nto discuss with you.
+Dialogue: 1,0:09:16.26,0:09:18.73,Default,,0,0,0,,Just leave me alone.
+Dialogue: 1,0:09:35.03,0:09:38.16,Default,,0,0,0,,I'm selfish. Always\Ndoing what I want to.
+Dialogue: 1,0:09:38.16,0:09:40.29,Default,,0,0,0,,I've been this way for\Nas long as I can remember.
+Dialogue: 1,0:09:40.29,0:09:41.46,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:09:41.46,0:09:44.25,Default,,0,0,0,,Whenever I find\Nsomething fun and exciting,
+Dialogue: 1,0:09:44.25,0:09:47.71,Default,,0,0,0,,I lose sight of\Neverything else around me.
+Dialogue: 1,0:09:47.71,0:09:50.38,Default,,0,0,0,,Yeah, that's right!\NYou couldn't be more selfish!
+Dialogue: 1,0:09:50.38,0:09:53.64,Default,,0,0,0,,You leave your family at the\Ndrop of a hat and go wherever!
+Dialogue: 1,0:09:53.64,0:09:55.89,Default,,0,0,0,,That's the reason Mom left you!
+Dialogue: 1,0:09:55.89,0:09:56.85,Default,,0,0,0,,[BOTH gasp]
+Dialogue: 1,0:09:56.85,0:09:57.81,Default,,0,0,0,,Easy there.
+Dialogue: 1,0:09:57.81,0:10:01.48,Default,,0,0,0,,You're right.\NEverything is 100% my fault.
+Dialogue: 1,0:10:01.48,0:10:03.44,Default,,0,0,0,,Because that's who I am.
+Dialogue: 1,0:10:03.44,0:10:06.77,Default,,0,0,0,,It's the essence of\NKenji Takayashiki.
+Dialogue: 1,0:10:09.15,0:10:11.95,Default,,0,0,0,,[KENJI]\NIf I gave up that lifestyle,
+Dialogue: 1,0:10:11.95,0:10:14.70,Default,,0,0,0,,I wouldn't\Nbe me anymore.
+Dialogue: 1,0:10:14.70,0:10:16.91,Default,,0,0,0,,Maybe that'll make you hate me,
+Dialogue: 1,0:10:16.91,0:10:21.08,Default,,0,0,0,,and there's nothing I can\Ndo about it. But I know,
+Dialogue: 1,0:10:21.08,0:10:23.87,Default,,0,0,0,,even if I become the most\Nhated person in your eyes,
+Dialogue: 1,0:10:23.87,0:10:26.92,Default,,0,0,0,,doesn't matter.\NI will always love you.
+Dialogue: 1,0:10:26.92,0:10:33.88,Default,,0,0,0,,And that'll never change.\NFrom now until forever.
+Dialogue: 1,0:10:33.88,0:10:38.05,Default,,0,0,0,,I just wanted to make\Nsure you knew that.
+Dialogue: 1,0:10:38.05,0:10:39.89,Default,,0,0,0,,[AYA]\NYou know what's funny, Dad?
+Dialogue: 1,0:10:39.89,0:10:40.97,Default,,0,0,0,,Uh?
+Dialogue: 1,0:10:40.97,0:10:41.81,Default,,0,0,0,,[AYA cries]
+Dialogue: 1,0:10:41.81,0:10:45.31,Default,,0,0,0,,[AYA] When I was little, I was\Na completely different person.
+Dialogue: 1,0:10:45.31,0:10:48.06,Default,,0,0,0,,Everything scared me,\Nright down to my own shadow.
+Dialogue: 1,0:10:48.06,0:10:50.07,Default,,0,0,0,,And I cried nonstop.
+Dialogue: 1,0:10:50.07,0:10:52.49,Default,,0,0,0,,But one day--you\Ndecided to take me
+Dialogue: 1,0:10:52.49,0:10:56.16,Default,,0,0,0,,along with you\Nto see the sunset.
+Dialogue: 1,0:10:56.16,0:10:58.16,Default,,0,0,0,,That's when you told me--
+Dialogue: 1,0:10:58.16,0:11:01.12,Default,,0,0,0,,the world's not a scary place,\Nso keep your chin up.
+Dialogue: 1,0:11:01.12,0:11:03.12,Default,,0,0,0,,Because some of the\Nbest days of your life
+Dialogue: 1,0:11:03.12,0:11:06.75,Default,,0,0,0,,haven't even happened yet.
+Dialogue: 1,0:11:06.75,0:11:08.96,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:11:08.96,0:11:11.80,Default,,0,0,0,,Some of the best days of your\Nlife haven't even happened yet,
+Dialogue: 1,0:11:11.80,0:11:13.88,Default,,0,0,0,,so gotta keep your chin up!
+Dialogue: 1,0:11:13.88,0:11:16.63,Default,,0,0,0,,At least that's\Nwhat my dad says!
+Dialogue: 1,0:11:16.63,0:11:21.01,Default,,0,0,0,,[laughing]
+Dialogue: 1,0:11:21.01,0:11:22.31,Default,,0,0,0,,Your words gave me courage
+Dialogue: 1,0:11:22.31,0:11:24.73,Default,,0,0,0,,and suddenly I wasn't\Nafraid of anything.
+Dialogue: 1,0:11:24.73,0:11:27.27,Default,,0,0,0,,The world became a place\NI could explore and live out
+Dialogue: 1,0:11:27.27,0:11:28.86,Default,,0,0,0,,more of my best days in.
+Dialogue: 1,0:11:28.86,0:11:31.32,Default,,0,0,0,,So hating you just\Nisn't an option for me!
+Dialogue: 1,0:11:31.32,0:11:32.73,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:11:32.73,0:11:36.65,Default,,0,0,0,,I've filled my life with so many\Nfun things and experiences.
+Dialogue: 1,0:11:36.65,0:11:40.33,Default,,0,0,0,,I just wanted to show\Nsome of them to you.
+Dialogue: 1,0:11:40.33,0:11:42.49,Default,,0,0,0,,You did?
+Dialogue: 1,0:11:46.29,0:11:50.13,Default,,0,0,0,,[KENJI]\NThis shop. Your friends.
+Dialogue: 1,0:11:50.13,0:11:52.21,Default,,0,0,0,,They're all a part\Nof that, aren't they?
+Dialogue: 1,0:11:52.21,0:11:53.80,Default,,0,0,0,,[AYA]\NYep!
+Dialogue: 1,0:11:53.80,0:11:56.17,Default,,0,0,0,,[laughs]
+Dialogue: 1,0:11:56.17,0:11:59.51,Default,,0,0,0,,Let's play one more round.\NOkay, Daddy?
+Dialogue: 1,0:12:00.05,0:12:01.76,Default,,0,0,0,,[TAKERU]\NHope to see you again.
+Dialogue: 1,0:12:01.76,0:12:02.72,Default,,0,0,0,,You, too.
+Dialogue: 1,0:12:02.72,0:12:05.52,Default,,0,0,0,,I-I'll make sure to have\Nmy wallet though next time.
+Dialogue: 1,0:12:05.52,0:12:06.77,Default,,0,0,0,,You guys rock!
+Dialogue: 1,0:12:06.77,0:12:09.60,Default,,0,0,0,,Seriously. Thank you\Nfor everything you did!
+Dialogue: 1,0:12:09.60,0:12:10.44,Default,,0,0,0,,Of course.
+Dialogue: 1,0:12:10.44,0:12:12.02,Default,,0,0,0,,We'll see you tomorrow.
+Dialogue: 1,0:12:12.02,0:12:15.23,Default,,0,0,0,,[AYA]\N'Kay. See ya!
+Dialogue: 1,0:12:15.23,0:12:16.44,Default,,0,0,0,,[BOTH sigh]
+Dialogue: 1,0:12:16.44,0:12:19.07,Default,,0,0,0,,What a relief.\NI'm glad they made up.
+Dialogue: 1,0:12:19.07,0:12:21.12,Default,,0,0,0,,But did you see\Nthe Blokus board?
+Dialogue: 1,0:12:21.12,0:12:22.70,Default,,0,0,0,,By the end of the second game,
+Dialogue: 1,0:12:22.70,0:12:25.16,Default,,0,0,0,,they both managed to\Nplay all of their pieces!
+Dialogue: 1,0:12:25.16,0:12:26.62,Default,,0,0,0,,[TAKERU]\NIt's called Blokus,
+Dialogue: 1,0:12:26.62,0:12:29.08,Default,,0,0,0,,but it's a smarter strat\Nnot to block anyone.
+Dialogue: 1,0:12:29.08,0:12:31.04,Default,,0,0,0,,You have a better chance\Nof playing more pieces
+Dialogue: 1,0:12:31.04,0:12:32.84,Default,,0,0,0,,if you let other players in.
+Dialogue: 1,0:12:32.84,0:12:35.25,Default,,0,0,0,,They focused more on opening\Nup and less on blocking,
+Dialogue: 1,0:12:35.25,0:12:36.67,Default,,0,0,0,,so they won.
+Dialogue: 1,0:12:36.67,0:12:38.13,Default,,0,0,0,,Is that why you\Nmade them play it?
+Dialogue: 1,0:12:38.13,0:12:40.34,Default,,0,0,0,,Were you thinking that message\Nmight get through to them?
+Dialogue: 1,0:12:40.34,0:12:41.97,Default,,0,0,0,,Yeah, okay.
+Dialogue: 1,0:12:41.97,0:12:43.64,Default,,0,0,0,,'Cause I'm really\Nthe type of person
+Dialogue: 1,0:12:43.64,0:12:45.47,Default,,0,0,0,,who would do\Nsomething like that.
+Dialogue: 1,0:12:45.47,0:12:46.89,Default,,0,0,0,,Gimme a break.
+Dialogue: 1,0:12:46.89,0:12:49.06,Default,,0,0,0,,I just thought if they\Nwere going to fight,
+Dialogue: 1,0:12:49.06,0:12:51.94,Default,,0,0,0,,a board game was a\Nbetter battleground.
+Dialogue: 1,0:13:02.28,0:13:05.37,Default,,0,0,0,,[EMILIA] Thank you for coming!\NMerry Christmas!
+Dialogue: 1,0:13:05.37,0:13:08.12,Default,,0,0,0,,[PARTY GOERS]\NMerry Christmas!
+Dialogue: 1,0:13:08.12,0:13:12.46,Default,,0,0,0,,Let's eat, drink, and have as\Nmuch fun as we possibly can!
+Dialogue: 1,0:13:12.46,0:13:14.21,Default,,0,0,0,,Everyone's feeling festive.
+Dialogue: 1,0:13:14.21,0:13:16.17,Default,,0,0,0,,And I'm right there with them!
+Dialogue: 1,0:13:16.17,0:13:18.72,Default,,0,0,0,,That's great, but what\Nhappened with your father?
+Dialogue: 1,0:13:18.72,0:13:20.63,Default,,0,0,0,,Oh, that. He went\Noff to photograph
+Dialogue: 1,0:13:20.63,0:13:23.22,Default,,0,0,0,,the bears in the end.\NIt's all good, though!
+Dialogue: 1,0:13:23.22,0:13:25.81,Default,,0,0,0,,He and I were able to talk\Nsome stuff out last night.
+Dialogue: 1,0:13:25.81,0:13:28.14,Default,,0,0,0,,He may be gone, but I\Nwon't miss him as much.
+Dialogue: 1,0:13:28.14,0:13:30.69,Default,,0,0,0,,Besides, he met my best friends.
+Dialogue: 1,0:13:30.69,0:13:32.48,Default,,0,0,0,,Out of everything I\Nwanted to share with him,
+Dialogue: 1,0:13:32.48,0:13:34.90,Default,,0,0,0,,you two were top priority!
+Dialogue: 1,0:13:34.90,0:13:36.44,Default,,0,0,0,,[SHOUTA]\NSo that's what she meant
+Dialogue: 1,0:13:36.44,0:13:38.23,Default,,0,0,0,,by introducing me to her dad.
+Dialogue: 1,0:13:38.23,0:13:40.24,Default,,0,0,0,,And here I thought I was gonna\Nhave to win his approval
+Dialogue: 1,0:13:40.24,0:13:42.74,Default,,0,0,0,,or something. Honestly,
+Dialogue: 1,0:13:42.74,0:13:45.24,Default,,0,0,0,,I'm kinda relieved it\Nturned out like this.
+Dialogue: 1,0:13:45.24,0:13:47.54,Default,,0,0,0,,But... Because I\Njumped to conclusions,
+Dialogue: 1,0:13:47.54,0:13:50.83,Default,,0,0,0,,I dragged Ryuji to this party.
+Dialogue: 1,0:13:50.83,0:13:51.79,Default,,0,0,0,,Huh?!
+Dialogue: 1,0:13:51.79,0:13:54.17,Default,,0,0,0,,It was nice of you\Nto drop by, Yoshioka.
+Dialogue: 1,0:13:54.17,0:13:55.88,Default,,0,0,0,,I hope you have fun\Nwith the games!
+Dialogue: 1,0:13:55.88,0:13:59.05,Default,,0,0,0,,Absolutely!
+Dialogue: 1,0:13:59.05,0:14:01.22,Default,,0,0,0,,Play on, playa.
+Dialogue: 1,0:14:02.76,0:14:04.18,Default,,0,0,0,,[EMILIA]\NPapa can handle the rest,
+Dialogue: 1,0:14:04.18,0:14:06.85,Default,,0,0,0,,which means I'm officially\Noff hostess duty.
+Dialogue: 1,0:14:06.85,0:14:08.47,Default,,0,0,0,,So it's game time!
+Dialogue: 1,0:14:08.47,0:14:10.77,Default,,0,0,0,,Ja! If no one's opposed,
+Dialogue: 1,0:14:10.77,0:14:14.35,Default,,0,0,0,,there's a game I've been\Nwanting to try for a while.
+Dialogue: 1,0:14:14.35,0:14:17.86,Default,,0,0,0,,This one! Ladies & Gentlemen.
+Dialogue: 1,0:14:17.86,0:14:20.03,Default,,0,0,0,,[MIDORI] Oh, the one where\Nyou pair up and compete
+Dialogue: 1,0:14:20.03,0:14:23.40,Default,,0,0,0,,over a whole week to see who can\Ndress the nicest for a party.
+Dialogue: 1,0:14:23.40,0:14:26.49,Default,,0,0,0,,Leave it to Midori. Of course\Nyou'd know this game!
+Dialogue: 1,0:14:26.49,0:14:29.29,Default,,0,0,0,,It already sounds fun!\NLet's give it a go!
+Dialogue: 1,0:14:29.29,0:14:30.83,Default,,0,0,0,,Yeah! I'm in!
+Dialogue: 1,0:14:30.83,0:14:34.54,Default,,0,0,0,,Mm... I'd play, but it\Nsounds like a girly game.
+Dialogue: 1,0:14:34.54,0:14:37.42,Default,,0,0,0,,And you are incorrect\Nin that assumption.
+Dialogue: 1,0:14:37.42,0:14:40.59,Default,,0,0,0,,Girls and boys pair up to\Nplay this game together!
+Dialogue: 1,0:14:40.59,0:14:41.67,Default,,0,0,0,,Girls and boys?
+Dialogue: 1,0:14:41.67,0:14:42.59,Default,,0,0,0,,Pair up?
+Dialogue: 1,0:14:42.59,0:14:44.55,Default,,0,0,0,,That's right! In\Nthis board game,
+Dialogue: 1,0:14:44.55,0:14:47.35,Default,,0,0,0,,the ladies are in charge of\Npurchasing the ensembles.
+Dialogue: 1,0:14:47.35,0:14:49.01,Default,,0,0,0,,What about the gentlemen?
+Dialogue: 1,0:14:49.01,0:14:51.22,Default,,0,0,0,,The men are responsible\Nfor making money
+Dialogue: 1,0:14:51.22,0:14:53.43,Default,,0,0,0,,so the girls can\Nbuy their outfits!
+Dialogue: 1,0:14:53.43,0:14:55.94,Default,,0,0,0,,Sounds a little bit like\Na racket to me, but okay.
+Dialogue: 1,0:14:55.94,0:14:58.23,Default,,0,0,0,,How about we divide\Ninto pairs now?
+Dialogue: 1,0:14:58.23,0:15:01.73,Default,,0,0,0,,I'll join the guy side since the\Nladies outnumber the gents.
+Dialogue: 1,0:15:01.73,0:15:03.44,Default,,0,0,0,,Sure thing.
+Dialogue: 1,0:15:04.28,0:15:06.82,Default,,0,0,0,,Let's play rock-paper-scissors\Nto decide the pairs.
+Dialogue: 1,0:15:06.82,0:15:07.91,Default,,0,0,0,,[SHOUTA, RYUJI gasp]
+Dialogue: 1,0:15:07.91,0:15:10.33,Default,,0,0,0,,[MIDORI]\NHere we go!
+Dialogue: 1,0:15:10.33,0:15:13.25,Default,,0,0,0,,Rock, paper, scissors, shoot!
+Dialogue: 1,0:15:14.33,0:15:17.67,Default,,0,0,0,,And the results are in.\NPair one is Tanoue and Aya.
+Dialogue: 1,0:15:17.67,0:15:19.42,Default,,0,0,0,,It's in the bag, right Tanoue?
+Dialogue: 1,0:15:19.42,0:15:21.00,Default,,0,0,0,,Uh. Right!
+Dialogue: 1,0:15:21.00,0:15:22.76,Default,,0,0,0,,[MIDORI]\NThen Yoshioka and Miki.
+Dialogue: 1,0:15:22.76,0:15:24.38,Default,,0,0,0,,Um. Good luck to you.
+Dialogue: 1,0:15:24.38,0:15:26.18,Default,,0,0,0,,Thank you. Same to you!
+Dialogue: 1,0:15:26.18,0:15:28.43,Default,,0,0,0,,And, the third pair\Nwill be Emmy and me.
+Dialogue: 1,0:15:28.43,0:15:32.27,Default,,0,0,0,,Sehr gut! Please earn\Nlots of money, ja?
+Dialogue: 1,0:15:32.27,0:15:33.77,Default,,0,0,0,,[SHOUTA]\NIt's a miracle!
+Dialogue: 1,0:15:33.77,0:15:36.35,Default,,0,0,0,,[RYUJI]\NWe are not worthy.
+Dialogue: 1,0:15:36.35,0:15:38.23,Default,,0,0,0,,[EMILIA] In this game,\Nthe ladies and gentlemen
+Dialogue: 1,0:15:38.23,0:15:40.19,Default,,0,0,0,,will be playing\Nat the same time.
+Dialogue: 1,0:15:40.19,0:15:41.77,Default,,0,0,0,,To start things off--
+Dialogue: 1,0:15:41.77,0:15:44.78,Default,,0,0,0,,the ladies play a craftsman\Ncard in front of a shop.
+Dialogue: 1,0:15:44.78,0:15:47.57,Default,,0,0,0,,This will determine what's\Navailable for purchase.
+Dialogue: 1,0:15:47.57,0:15:50.07,Default,,0,0,0,,There are four categories\Nfor these cards.
+Dialogue: 1,0:15:50.07,0:15:52.58,Default,,0,0,0,,First is the "dress,"\Nwith four types.
+Dialogue: 1,0:15:52.58,0:15:55.62,Default,,0,0,0,,The second is "accessory,"\Nwhich has five types.
+Dialogue: 1,0:15:55.62,0:15:58.67,Default,,0,0,0,,The third one, "jewelry,"\Nalso has four types.
+Dialogue: 1,0:15:58.67,0:16:02.21,Default,,0,0,0,,And 20 different "maids"\Nmake up the last category!
+Dialogue: 1,0:16:02.21,0:16:04.71,Default,,0,0,0,,We buy these things, dress\Nourselves up for the ball,
+Dialogue: 1,0:16:04.71,0:16:06.42,Default,,0,0,0,,and show up looking stunning!
+Dialogue: 1,0:16:06.42,0:16:08.01,Default,,0,0,0,,[BOTH gasp]
+Dialogue: 1,0:16:08.01,0:16:10.01,Default,,0,0,0,,Our role is a crucial one.
+Dialogue: 1,0:16:10.01,0:16:12.39,Default,,0,0,0,,We have to make a profit\Nin the futures market.
+Dialogue: 1,0:16:12.39,0:16:13.35,Default,,0,0,0,,Meaning?
+Dialogue: 1,0:16:13.35,0:16:16.39,Default,,0,0,0,,We need money to provide\Nfor our ladies.
+Dialogue: 1,0:16:16.39,0:16:20.10,Default,,0,0,0,,There are 15 tokens with one of\Nsix different goods on them,
+Dialogue: 1,0:16:20.10,0:16:22.77,Default,,0,0,0,,and we place all 15 facedown.
+Dialogue: 1,0:16:22.77,0:16:25.86,Default,,0,0,0,,The gentlemen then\Nsimultaneously flip them over,
+Dialogue: 1,0:16:25.86,0:16:28.86,Default,,0,0,0,,and collect three of\Nany type they choose.
+Dialogue: 1,0:16:28.86,0:16:30.74,Default,,0,0,0,,Next we sell these\Nhard-earned goods
+Dialogue: 1,0:16:30.74,0:16:32.53,Default,,0,0,0,,for the rate\Nindicated on the card.
+Dialogue: 1,0:16:32.53,0:16:35.16,Default,,0,0,0,,Keep in mind there's something\Ncalled a Contract card,
+Dialogue: 1,0:16:35.16,0:16:37.25,Default,,0,0,0,,and the first player to\Ndraw it gets a bonus.
+Dialogue: 1,0:16:37.25,0:16:39.21,Default,,0,0,0,,I guess it's every\Ngentleman for himself.
+Dialogue: 1,0:16:39.21,0:16:41.00,Default,,0,0,0,,It's first come, first serve.
+Dialogue: 1,0:16:41.00,0:16:42.63,Default,,0,0,0,,Better bring your A game.
+Dialogue: 1,0:16:42.63,0:16:44.50,Default,,0,0,0,,I'm counting on you,\Nso don't screw up!
+Dialogue: 1,0:16:44.50,0:16:46.46,Default,,0,0,0,,Um. Just do your best.
+Dialogue: 1,0:16:46.46,0:16:48.30,Default,,0,0,0,,[RYUJI, SHOUTA]\NYeah. Okay.
+Dialogue: 1,0:16:48.30,0:16:50.09,Default,,0,0,0,,Are you boys ready to play?
+Dialogue: 1,0:16:50.09,0:16:51.26,Default,,0,0,0,,[RYUJI, SHOUTA]\NYes!
+Dialogue: 1,0:16:51.26,0:16:53.47,Default,,0,0,0,,[MIDORI]\NGet set, go!
+Dialogue: 1,0:16:55.77,0:16:59.10,Default,,0,0,0,,Right! While they're busy doing\Nthat, we get to go shop!
+Dialogue: 1,0:16:59.10,0:17:00.69,Default,,0,0,0,,[MIKI, AYA]\NYay!
+Dialogue: 1,0:17:00.69,0:17:04.11,Default,,0,0,0,,[AYA]\NWow! They're all so cute!
+Dialogue: 1,0:17:04.11,0:17:07.24,Default,,0,0,0,,[MIKI] And it's hard to pick.\NThere are so many choices!
+Dialogue: 1,0:17:07.24,0:17:09.86,Default,,0,0,0,,It sure would be nice if\Nwe could have all of them.
+Dialogue: 1,0:17:09.86,0:17:12.53,Default,,0,0,0,,[AYA]\NIt really would!
+Dialogue: 1,0:17:12.53,0:17:16.04,Default,,0,0,0,,[EMILIA] So, has everyone made\Ntheir selections by now?
+Dialogue: 1,0:17:16.04,0:17:19.04,Default,,0,0,0,,All right, girls! Try to be\Ncute when asking for money.
+Dialogue: 1,0:17:19.04,0:17:22.33,Default,,0,0,0,,[AYA] Okay! Hey, Tanoue!\NPlease buy this.
+Dialogue: 1,0:17:22.33,0:17:24.75,Default,,0,0,0,,[EMILIA]\NYou can do better than that.
+Dialogue: 1,0:17:24.75,0:17:26.96,Default,,0,0,0,,Speak to Shouta as if\Nhe were your husband.
+Dialogue: 1,0:17:26.96,0:17:29.01,Default,,0,0,0,,Ah, I got it!
+Dialogue: 1,0:17:29.01,0:17:31.93,Default,,0,0,0,,I really want this.\NPretty please?
+Dialogue: 1,0:17:31.93,0:17:33.59,Default,,0,0,0,,[gasping]
+Dialogue: 1,0:17:33.59,0:17:36.31,Default,,0,0,0,,Your wish is my command!\NI'll buy anything you want!
+Dialogue: 1,0:17:36.31,0:17:37.27,Default,,0,0,0,,[AYA]\NThanks, babe!
+Dialogue: 1,0:17:37.27,0:17:39.18,Default,,0,0,0,,Let's see here.
+Dialogue: 1,0:17:43.85,0:17:47.61,Default,,0,0,0,,[SHOUTA]\NWe're way outta my price range.
+Dialogue: 1,0:17:47.61,0:17:50.78,Default,,0,0,0,,Um. Would you divorce me if we\Nsettled for just the dress?
+Dialogue: 1,0:17:50.78,0:17:54.66,Default,,0,0,0,,What?! That's what I get\Nfor marrying a bum.
+Dialogue: 1,0:17:54.66,0:17:56.53,Default,,0,0,0,,[gasping]
+Dialogue: 1,0:17:58.33,0:18:01.37,Default,,0,0,0,,Wait, are you sure?\NThis is all you want?
+Dialogue: 1,0:18:01.37,0:18:04.17,Default,,0,0,0,,Yes. That's right.\NMay I please buy it?
+Dialogue: 1,0:18:04.17,0:18:06.50,Default,,0,0,0,,Yes! Of course you may!
+Dialogue: 1,0:18:06.50,0:18:10.42,Default,,0,0,0,,[RYUJI] Man. She's really\Nbeing modest here.
+Dialogue: 1,0:18:10.42,0:18:12.13,Default,,0,0,0,,Really modest.
+Dialogue: 1,0:18:12.59,0:18:16.14,Default,,0,0,0,,Uh? Thank you for my accessory!
+Dialogue: 1,0:18:17.68,0:18:19.72,Default,,0,0,0,,[EMILIA]\NPlease, Midori?
+Dialogue: 1,0:18:19.72,0:18:22.02,Default,,0,0,0,,There's no denying that\Nthis tiara and necklace
+Dialogue: 1,0:18:22.02,0:18:23.48,Default,,0,0,0,,are a match made in heaven!
+Dialogue: 1,0:18:23.48,0:18:25.56,Default,,0,0,0,,It's too expensive to buy both.
+Dialogue: 1,0:18:25.56,0:18:27.48,Default,,0,0,0,,You can have one,\Nand that's final.
+Dialogue: 1,0:18:27.48,0:18:28.94,Default,,0,0,0,,[EMILIA]\NOh, but darling.
+Dialogue: 1,0:18:28.94,0:18:30.03,Default,,0,0,0,,Huh?
+Dialogue: 1,0:18:30.03,0:18:31.11,Default,,0,0,0,,If you buy them for me,
+Dialogue: 1,0:18:31.11,0:18:33.11,Default,,0,0,0,,I promise to make it\Nworth your while.
+Dialogue: 1,0:18:33.11,0:18:34.03,Default,,0,0,0,,Please?
+Dialogue: 1,0:18:34.03,0:18:36.53,Default,,0,0,0,,[MIDORI grunts, chuckles]
+Dialogue: 1,0:18:36.53,0:18:38.45,Default,,0,0,0,,You drive a hard bargain.
+Dialogue: 1,0:18:38.45,0:18:40.95,Default,,0,0,0,,I'll pay 100 pounds\Nto keep it for you.
+Dialogue: 1,0:18:40.95,0:18:44.04,Default,,0,0,0,,Wunderbar!\NI love you very much!
+Dialogue: 1,0:18:44.04,0:18:47.42,Default,,0,0,0,,And that brings us to\Nthe end of day one. Cool.
+Dialogue: 1,0:18:47.42,0:18:50.88,Default,,0,0,0,,Five more days, and we'll be\Non our way to a fancy ball!
+Dialogue: 1,0:18:50.88,0:18:52.13,Default,,0,0,0,,Yeah!
+Dialogue: 1,0:18:52.13,0:18:55.13,Default,,0,0,0,,Wait. We repeat this\Nnightmare five times?
+Dialogue: 1,0:18:55.13,0:18:56.51,Default,,0,0,0,,That's right.
+Dialogue: 1,0:18:56.51,0:18:59.18,Default,,0,0,0,,I said the party was in\Nseven days, didn't I?
+Dialogue: 1,0:18:59.18,0:19:00.81,Default,,0,0,0,,Good luck, my darling!
+Dialogue: 1,0:19:00.81,0:19:03.43,Default,,0,0,0,,Um. Please try not to\Noverwork yourself.
+Dialogue: 1,0:19:03.43,0:19:05.90,Default,,0,0,0,,Make tons of money\Nthat I can blow!
+Dialogue: 1,0:19:05.90,0:19:08.86,Default,,0,0,0,,[SHOUTA]\NAh, man. This isn't just a game.
+Dialogue: 1,0:19:08.86,0:19:12.49,Default,,0,0,0,,[RYUJI]\NIt's a test of masculinity.
+Dialogue: 1,0:19:12.49,0:19:14.45,Default,,0,0,0,,[SHOUTA]\NI'm not gonna lose!
+Dialogue: 1,0:19:14.45,0:19:15.86,Default,,0,0,0,,[RYUJI]\NI'll win this!
+Dialogue: 1,0:19:15.86,0:19:17.66,Default,,0,0,0,,It's day two!
+Dialogue: 1,0:19:17.66,0:19:20.12,Default,,0,0,0,,Ready, set, make money!
+Dialogue: 1,0:19:40.72,0:19:42.10,Default,,0,0,0,,I'm rich.
+Dialogue: 1,0:19:42.10,0:19:45.23,Default,,0,0,0,,[PARTY GOER B]\NI'll be honest. You're cute.
+Dialogue: 1,0:19:45.23,0:19:46.56,Default,,0,0,0,,[AYA]\NWhy, madam!
+Dialogue: 1,0:19:46.56,0:19:48.52,Default,,0,0,0,,[MIKI gasps]
+Dialogue: 1,0:19:48.52,0:19:51.65,Default,,0,0,0,,That dress you're wearing\Nis absolutely fabulous!
+Dialogue: 1,0:19:51.65,0:19:53.98,Default,,0,0,0,,Where on earth did you\Nfind such a treasure?
+Dialogue: 1,0:19:53.98,0:19:56.20,Default,,0,0,0,,[MIKI]\NA favorite emporium of mine.
+Dialogue: 1,0:19:56.20,0:19:58.86,Default,,0,0,0,,I must say, that\Ntiara is gorgeous.
+Dialogue: 1,0:19:58.86,0:20:00.91,Default,,0,0,0,,[AYA]\NOh, do you recognize it?
+Dialogue: 1,0:20:00.91,0:20:03.87,Default,,0,0,0,,Lolo Laverne came out\Nwith it not too long ago.
+Dialogue: 1,0:20:03.87,0:20:05.83,Default,,0,0,0,,[EMILIA] I'm pleased to\Nsee you're all together.
+Dialogue: 1,0:20:05.83,0:20:07.25,Default,,0,0,0,,[BOTH]\NUh?
+Dialogue: 1,0:20:12.67,0:20:14.26,Default,,0,0,0,,Fine party, isn't it?
+Dialogue: 1,0:20:14.26,0:20:15.63,Default,,0,0,0,,Whoa...
+Dialogue: 1,0:20:15.63,0:20:17.26,Default,,0,0,0,,Pretty...
+Dialogue: 1,0:20:17.55,0:20:19.26,Default,,0,0,0,,[MIDORI]\N...22, 23...
+Dialogue: 1,0:20:19.26,0:20:21.93,Default,,0,0,0,,Plus three from\Nthe maid makes 26!
+Dialogue: 1,0:20:21.93,0:20:23.56,Default,,0,0,0,,Emmy and I win!
+Dialogue: 1,0:20:23.56,0:20:27.18,Default,,0,0,0,,We won because the power of\Nour love could conquer anything!
+Dialogue: 1,0:20:27.18,0:20:29.98,Default,,0,0,0,,Oh, darling! I love you!
+Dialogue: 1,0:20:29.98,0:20:32.40,Default,,0,0,0,,I, um, uh...
+Dialogue: 1,0:20:32.40,0:20:34.23,Default,,0,0,0,,It's my fault that we lost.
+Dialogue: 1,0:20:34.23,0:20:36.24,Default,,0,0,0,,If only I could've\Nmade more money.
+Dialogue: 1,0:20:36.24,0:20:38.28,Default,,0,0,0,,Oh, please don't say that!
+Dialogue: 1,0:20:38.28,0:20:41.16,Default,,0,0,0,,You did a lot for me.
+Dialogue: 1,0:20:41.16,0:20:46.04,Default,,0,0,0,,You deserve nothing but thanks.\NI'm happy. This was just enough.
+Dialogue: 1,0:20:46.04,0:20:47.46,Default,,0,0,0,,[RYUJI]\NMm!
+Dialogue: 1,0:20:49.00,0:20:54.25,Default,,0,0,0,,[RYUJI] I will provide for her\Nfor the rest of my life!
+Dialogue: 1,0:20:54.25,0:20:56.63,Default,,0,0,0,,Aw, shucks. We lost again.
+Dialogue: 1,0:20:56.63,0:20:58.26,Default,,0,0,0,,[SHOUTA gasping]
+Dialogue: 1,0:20:58.26,0:21:01.47,Default,,0,0,0,,I guess someone has to\Nend up in last place, huh?
+Dialogue: 1,0:21:01.47,0:21:03.72,Default,,0,0,0,,[AYA laughs]
+Dialogue: 1,0:21:03.72,0:21:05.76,Default,,0,0,0,,[SHOUTA]\NTakayashiki...
+Dialogue: 1,0:21:06.89,0:21:08.35,Default,,0,0,0,,[AYA]\NLater, alligators!
+Dialogue: 1,0:21:08.35,0:21:10.94,Default,,0,0,0,,Make sure Miki gets there\Nsafe and sound, okay?
+Dialogue: 1,0:21:10.94,0:21:11.77,Default,,0,0,0,,[RYUJI]\NRight.
+Dialogue: 1,0:21:11.77,0:21:14.27,Default,,0,0,0,,[MIKI]\NThanks, Aya. See you later!
+Dialogue: 1,0:21:14.27,0:21:16.40,Default,,0,0,0,,Well. You wanna get going, too?
+Dialogue: 1,0:21:16.40,0:21:18.99,Default,,0,0,0,,Yeah. Let's go.
+Dialogue: 1,0:21:18.99,0:21:21.70,Default,,0,0,0,,[SHOUTA] I really let her\Ndown during that game.
+Dialogue: 1,0:21:21.70,0:21:23.12,Default,,0,0,0,,[AYA]\NOoh!
+Dialogue: 1,0:21:23.12,0:21:24.53,Default,,0,0,0,,It's freezing!
+Dialogue: 1,0:21:24.53,0:21:26.62,Default,,0,0,0,,I'd give anything for some\Nhot cocoa right now!
+Dialogue: 1,0:21:26.62,0:21:29.33,Default,,0,0,0,,Oh! Almost forgot.
+Dialogue: 1,0:21:29.33,0:21:31.42,Default,,0,0,0,,Here, take this!
+Dialogue: 1,0:21:31.42,0:21:34.38,Default,,0,0,0,,Uh. I got you a\NChristmas present.
+Dialogue: 1,0:21:34.38,0:21:36.96,Default,,0,0,0,,A Christmas present?\NBut why me?
+Dialogue: 1,0:21:36.96,0:21:42.93,Default,,0,0,0,,[SHOUTA] Was that too much?\NDang it! I'm so dumb!
+Dialogue: 1,0:21:42.93,0:21:43.89,Default,,0,0,0,,[AYA]\NThank you!
+Dialogue: 1,0:21:43.89,0:21:45.05,Default,,0,0,0,,[SHOUTA]\NHuh?
+Dialogue: 1,0:21:45.05,0:21:47.97,Default,,0,0,0,,I was surprised because I didn't\Nexpect you to get me something,
+Dialogue: 1,0:21:47.97,0:21:50.35,Default,,0,0,0,,but then I remembered,\N"'Tis the season to be giving!"
+Dialogue: 1,0:21:50.35,0:21:52.27,Default,,0,0,0,,Right. 'Tis the season.
+Dialogue: 1,0:21:52.27,0:21:53.31,Default,,0,0,0,,[laughing]
+Dialogue: 1,0:21:53.31,0:21:55.27,Default,,0,0,0,,[SHOUTA]\NCrisis averted!
+Dialogue: 1,0:21:55.27,0:21:56.86,Default,,0,0,0,,[AYA]\NCan I open it?
+Dialogue: 1,0:21:56.86,0:21:58.36,Default,,0,0,0,,Yeah. Go for it!
+Dialogue: 1,0:21:58.36,0:21:59.57,Default,,0,0,0,,[rustling]
+Dialogue: 1,0:21:59.57,0:22:02.40,Default,,0,0,0,,[AYA]\NWow, what a cute pair of gloves!
+Dialogue: 1,0:22:02.40,0:22:04.03,Default,,0,0,0,,They're warm, too!
+Dialogue: 1,0:22:04.03,0:22:07.62,Default,,0,0,0,,You've been giving me stuff all\Nnight tonight, haven't you?
+Dialogue: 1,0:22:07.62,0:22:10.70,Default,,0,0,0,,Thanks a lot.\NI couldn't be happier!
+Dialogue: 1,0:22:10.70,0:22:12.25,Default,,0,0,0,,[gasping]
+Dialogue: 1,0:22:12.25,0:22:15.50,Default,,0,0,0,,So! Does this mean you found it\Nin your heart to forgive me?
+Dialogue: 1,0:22:15.50,0:22:17.09,Default,,0,0,0,,[AYA]\NHuh?
+Dialogue: 1,0:22:17.09,0:22:19.59,Default,,0,0,0,,[SHOUTA] I couldn't buy\Nyou any gloves earlier.
+Dialogue: 1,0:22:19.59,0:22:22.88,Default,,0,0,0,,I hope this makes up for it.
+Dialogue: 1,0:22:22.88,0:22:24.30,Default,,0,0,0,,[MIKI]\NI appreciate you walking me
+Dialogue: 1,0:22:24.30,0:22:26.22,Default,,0,0,0,,all the way to the\Nstation like this.
+Dialogue: 1,0:22:26.22,0:22:27.14,Default,,0,0,0,,Just a second!
+Dialogue: 1,0:22:27.14,0:22:28.72,Default,,0,0,0,,Huh?
+Dialogue: 1,0:22:28.72,0:22:31.27,Default,,0,0,0,,[RYUJI]\NI, uh...
+Dialogue: 1,0:22:31.27,0:22:36.56,Default,,0,0,0,,[RYUJI] C'mon, say it! Tell her\N"I want to see you again!"
+Dialogue: 1,0:22:36.56,0:22:39.69,Default,,0,0,0,,[RYUJI] I hope you have\Na happy new year!
+Dialogue: 1,0:22:39.69,0:22:41.94,Default,,0,0,0,,[RYUJI]\NI failed!
+Dialogue: 1,0:22:44.91,0:22:46.95,Default,,0,0,0,,Yeah, see you again next year.
+Dialogue: 1,0:22:46.95,0:22:48.12,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:22:48.12,0:22:50.04,Default,,0,0,0,,[RYUJI]\NAgain?
+Dialogue: 1,0:22:50.04,0:22:53.91,Default,,0,0,0,,[MIKI] Mm? Oh, wow!\NWould you look at that!
+Dialogue: 1,0:22:56.71,0:23:00.75,Default,,0,0,0,,[AYA] How cool! It's really\Nstarting to snow!
+Dialogue: 1,0:23:16.10,0:23:20.90,Default,,0,0,0,,[MIDORI] I think it's about\Ntime I headed home, too.
+Dialogue: 1,0:23:20.90,0:23:24.99,Default,,0,0,0,,Darling. I love you so much!
+Dialogue: 1,0:23:24.99,0:23:28.91,Default,,0,0,0,,Huh? What?!
+Dialogue: 1,0:23:31.04,0:23:33.41,Default,,0,0,0,,[MIDORI] I've decided to submit\Nmy game to a competition
+Dialogue: 1,0:23:33.41,0:23:34.91,Default,,0,0,0,,all the way in New York!
+Dialogue: 1,0:23:34.91,0:23:36.83,Default,,0,0,0,,I'm not running away anymore--
+Dialogue: 1,0:23:36.83,0:23:39.00,Default,,0,0,0,,whatever the results may be!
+
+ 
